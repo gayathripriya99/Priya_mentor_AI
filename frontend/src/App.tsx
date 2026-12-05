@@ -1,4 +1,4 @@
-// App.tsx - This is the main component of our app
+﻿// App.tsx - This is the main component of our app
 // Think of it like the "root" of a tree - everything starts here
 
 import { useState } from 'react'
@@ -42,7 +42,7 @@ function App() {
       const aiMessage: Message = { role: 'ai', content: data.response }
       setMessages(prev => [...prev, aiMessage])
 
-    } catch (error) {
+    } catch {
       // If something goes wrong, show error
       setMessages(prev => [...prev, { role: 'ai', content: 'Error: Could not connect to AI' }])
     }
@@ -56,7 +56,7 @@ function App() {
 
       {/* Header */}
       <div className="bg-gray-800 p-4 text-center border-b border-gray-700">
-        <h1 className="text-2xl font-bold text-purple-400">🎓 Priya Mentor AI</h1>
+        <h1 className="text-2xl font-bold text-purple-400">ðŸŽ“ Priya Mentor AI</h1>
         <p className="text-gray-400 text-sm">Your Personal AI Learning Companion</p>
       </div>
 
@@ -65,7 +65,7 @@ function App() {
         {/* Show welcome message if no messages yet */}
         {messages.length === 0 && (
           <div className="text-center text-gray-500 mt-20">
-            <p className="text-4xl mb-4">👋</p>
+            <p className="text-4xl mb-4">ðŸ‘‹</p>
             <p className="text-xl">Hi! I'm your AI mentor.</p>
             <p>Ask me anything to get started!</p>
           </div>
@@ -86,7 +86,7 @@ function App() {
             >
               {/* Show who sent the message */}
               <p className="text-xs opacity-70 mb-1">
-                {msg.role === 'user' ? 'You' : '🤖 Priya AI'}
+                {msg.role === 'user' ? 'You' : 'ðŸ¤– Priya AI'}
               </p>
               <p className="whitespace-pre-wrap">{msg.content}</p>
             </div>
@@ -97,7 +97,7 @@ function App() {
         {loading && (
           <div className="flex justify-start">
             <div className="bg-gray-700 p-3 rounded-lg">
-              <p className="text-xs opacity-70 mb-1">🤖 Priya AI</p>
+              <p className="text-xs opacity-70 mb-1">ðŸ¤– Priya AI</p>
               <p className="animate-pulse">Thinking...</p>
             </div>
           </div>

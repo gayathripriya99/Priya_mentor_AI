@@ -1,15 +1,43 @@
-# Python virtual env and cache
-backend/venv/
-backend/__pycache__/
-backend/*.pyc
-backend/.env
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
 
-# Node modules and build output
-frontend/node_modules/
-frontend/dist/
-frontend/dist-ssr/
-frontend/*.local
+# Python virtual environments and cache
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# OS files
+# Node dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+
+# OS and editor files
 .DS_Store
 Thumbs.db
+.vscode/
+
+# Temporary backups
+*.backup
+*.documents-backup
+*.bak
+*.old
+*.encoding-backup
+*.phase2-backup
+
+# Temporary project and diagnostic files
+backend/inspect_auth.py
+backend/inspect_roles.py
+backend_api.json
+backend_source.zip
+pdfissuecmd.txt
+projectinfos.txt
+
+# Local JWT secret utility
+backend/set_jwt_secret.py
